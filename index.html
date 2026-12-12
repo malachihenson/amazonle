@@ -2,8 +2,56 @@
 <html>
     <head>
         <title>Amazonle</title>
+        <link rel="stylesheet" href="style.css">
     </head>
     <body>
-        
+        <div id="getStarted">
+            <div id="getStartedContainer">
+                <h1>Amazonle</h1>
+                <h3>Can you guess the price of the Amazon item?</h3>
+                <button onclick="startGame();">Go!</button>
+            </div>
+        </div>
+        <div id="main">
+            <div id="itemInfo">
+                <img src="img/tree.png" height="200px" id="itemImg">
+                <div>
+                    <h1 id="itemName">National Tree Company 4.5ft Pre-Lit Kingswood Fir Slim Christmas Tree</h1>
+                </div>
+            </div>
+            <div id="guess">
+                <h2>How much does it cost?</h2>
+                <div id="guessArea">
+                    <div id="guessPanel">
+                        <h2>Guesses: 0</h2>
+                        <div id="guessSection">
+                            <div class="priceGuess">
+                                <p>$97.44</p>
+                                <span class="correctNum">1</span>
+                                <span class="placeNum">1</span>
+                                <span class="wrongNum">1</span>
+                            </div>
+                        </div>
+                        <div id="guessBottom">
+                            <span class="guessLetter">$</span>
+                            <input type="number">
+                            <span class="guessLetter">.</span>
+                            <input type="number">
+                            <button>Guess</button>
+                        </div>
+                    </div>
+                    <div id="infoPanel"></div>
+                </div>
+            </div>
+        </div>
     </body>
+    <script>
+        var getStarted = document.getElementById("getStarted");
+        var main = document.getElementById("main");
+
+        function startGame() {
+            getStarted.style.display = "none";
+            main.style.display = "block";
+        }
+    </script>
 </html>
